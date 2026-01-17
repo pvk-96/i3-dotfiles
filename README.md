@@ -15,3 +15,4 @@ This repo contains my personal Linux configuration.
 - Install scripts are per-distro
 - No system files included
 
+# i3-dotfiles
