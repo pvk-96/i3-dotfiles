@@ -1,0 +1,41 @@
+* {
+    bg: #1e1e2e;
+    fg: #cdd6f4;
+    accent: #89b4fa;
+
+    background-color: @bg;
+    text-color: @fg;
+}
+
+window {
+    width: 35%;
+    border-radius: 12px;
+    border: 2px;
+    border-color: @accent;
+    padding: 12px;
+}
+
+inputbar {
+    children: [prompt, entry];
+    spacing: 10px;
+}
+
+entry {
+    placeholder: "Search…";
+}
+
+listview {
+    lines: 7;
+    spacing: 6px;
+}
+
+element {
+    padding: 8px;
+    border-radius: 8px;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: #11111b;
+}
+

@@ -1,13 +1,17 @@
-## Visual Customizations
-- **Wallpapers**: [dharmx/walls](https://github.com/dharmx/walls.git)
-- **GTK Theme**: [Graphite-gtk-theme](https://github.com/vinceliuice/Graphite-gtk-theme)
-- **Icon Theme**: [Tela circle black dark](https://github.com/vinceliuice/Tela-circle-icon-theme)
-- **Interface Font**: [Inter Nerd Font](https://github.com/ayusshrathore/inter-nerd-font)
-- **Terminal Font**: [SF Mono Nerd Font](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized)
-- **Cursor**: [elementary](https://github.com/kaesetoast/elementary-cursors)
-- **Notificastion daemon**: [dunst](https://github.com/dunst-project/dunst)
+# My Dotfiles
 
-![](images/vid.gif)
-![](images/1.png)
-![](images/2.png)
-![](images/3.png)
+This repo contains my personal Linux configuration.
+
+## Includes
+- i3 window manager
+- zsh + oh-my-zsh
+- polybar
+- rofi
+- neofetch (custom ASCII)
+- custom welcome banner
+
+## Notes
+- Configs are distro-agnostic
+- Install scripts are per-distro
+- No system files included
+
